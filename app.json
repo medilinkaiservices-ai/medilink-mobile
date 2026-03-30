@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Medilink Mobile",
+    "slug": "medilink-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.medilink.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.medilink.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
